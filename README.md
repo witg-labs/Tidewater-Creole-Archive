@@ -13,9 +13,18 @@ A documented family archive of the interconnected Nanticoke, Lenape, and Delmarv
 
 This is the public front door of the archive. The working archive itself, the records, the database, and the research files, is kept private. It holds material about living people and family documents that were shared in confidence, and it stays closed for their protection. What is public is the published archive and the stories that come out of it, at the links above.
 
-## How the archive is built
+## The system: VLGS
 
-Every link in the archive has to be proven, not assumed. Primary records outrank family trees and secondary collections, a record image outranks an index entry, and conflicts are shown rather than smoothed over. Living people appear without dates. The standard the archive follows is published openly as [VLGS, the Verified Lineage Genealogy Standard](https://github.com/witg-labs/Verified-Lineage-Genealogy-Standard).
+The archive runs on VLGS, the Verified Lineage Genealogy Standard, and VLGS is a product of this archive: the standard was written out of the rules this archive was already being built by, then published openly for anyone to use. Every link here has to be proven, not assumed. Primary records outrank family trees and secondary collections, a record image outranks an index entry, and conflicts are shown rather than smoothed over. Living people appear without dates.
+
+- [VLGS on GitHub](https://github.com/witg-labs/Verified-Lineage-Genealogy-Standard)
+- [VLGS, on Written In The Genome](https://writteninthegenome.blog/vlgs/)
+
+## Documentation
+
+- [How proof works in this archive](docs/evidence-standard.md)
+- [Families and places](docs/families-and-places.md)
+- [Sources](docs/sources.md)
 
 ## Sources
 
